@@ -1,0 +1,10 @@
+# Personal WhatsApp session/chat data - never commit this
+whatsapp-bridge/store/
+
+# Build output
+whatsapp-bridge/whatsapp-bridge.exe
+whatsapp-mcp-server/.venv/
+whatsapp-mcp-server/__pycache__/
+
+# Generated at setup time (contains the installer's own machine path)
+claude-config-snippet.json
