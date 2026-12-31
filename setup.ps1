@@ -1,4 +1,4 @@
-# Kondaas - WhatsApp bridge setup for Claude (run once)
+# WhatsApp bridge setup for Claude (run once)
 # Right-click > Run with PowerShell
 $ErrorActionPreference = "Continue"
 $Root = Split-Path -Parent $MyInvocation.MyCommand.Path

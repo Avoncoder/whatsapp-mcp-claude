@@ -1,4 +1,4 @@
-WhatsApp for Claude - Kondaas
+WhatsApp for Claude
 
 1. Right-click SETUP.bat > Run as administrator (one time, ~10 min; installs Go, uv, builds
    the bridge, points the Claude desktop app at it, and sets it to start automatically at login).
